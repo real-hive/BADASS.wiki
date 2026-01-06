@@ -35,5 +35,4 @@ The script will proceed to do a number of actions:
 - Normalize ride and hi hat into a new track, only used for note detection
 - Clean up and normalize the crash into a new track, only used for note detection
 - Get rid of empty tracks left over by the media items that were moved
-
-You can now line up your audio tracks and create the tempo map.
+You can now line up your audio tracks and create the tempo map or you can import your existing tempo map and properly align the audio.
