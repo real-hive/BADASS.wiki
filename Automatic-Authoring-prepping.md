@@ -3,7 +3,7 @@ You can one-click prep your Reaper project for automatic authoring. Since automa
 
 ## Getting your audio
 ### Feeding it
-The first step is to get isolated drums stems, meaning not just isolated drums but snare, kick, ride, etc. tracks. Start feeding your song audio to a stems separation processor. Mypick is [text](mvsep.com), that also has a very reasonable premium credits plan. Use whatever model you think is best, I'm using the latest Ensemble model. The objective is to get all stems extracted: kick, snare, hi hat, ride, crash and toms (you will also end up with a residuals track possibly). You should also have the complete drums track (not mandatory but recommended for quickly inspecting the complete drums audio) and the complete song for reference.
+The first step is to get isolated drums stems, meaning not just isolated drums but snare, kick, ride, etc. tracks. Start feeding your song audio to a stems separation processor. Mypick is [mvsep](https://mvsep.com), that also has a very reasonable premium credits plan. Use whatever model you think is best, I'm using the latest Ensemble model. The objective is to get all stems extracted: kick, snare, hi hat, ride, crash and toms (you will also end up with a residuals track possibly). You should also have the complete drums track (not mandatory but recommended for quickly inspecting the complete drums audio) and the complete song for reference.
 ### Prepping it
 Your resulting stems will (and should) contain the name of the stem in the file name. If you want to take full advantage of the automated prepping process, make sure your file names contain these strings:
 snare
